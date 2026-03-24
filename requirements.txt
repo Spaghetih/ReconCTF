@@ -1,0 +1,9 @@
+# ReconCTF - Dépendances Python
+# Les outils principaux sont installés via apt/go (voir install.sh)
+
+# Outils pip
+arjun
+droopescan
+git-dumper
+enum4linux-ng
+cmseek
